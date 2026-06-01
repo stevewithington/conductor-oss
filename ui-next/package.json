@@ -74,7 +74,7 @@
     "@use-gesture/react": "^10.2.21",
     "@xstate/inspect": "^0.8.0",
     "@xstate/react": "^3.2.1",
-    "ajv": "^8.17.1",
+    "ajv": "^8.20.0",
     "ajv-errors": "^3.0.0",
     "ajv-formats": "^3.0.1",
     "autosuggest-highlight": "^3.3.4",
@@ -94,7 +94,7 @@
     "monaco-languages-jq": "^1.0.0",
     "prismjs": "^1.27.0",
     "prop-types": "^15.7.2",
-    "qs": "^6.15.1",
+    "qs": "^6.15.2",
     "react-container-query": "^0.12.0",
     "react-data-table-component": "^7.5.3",
     "react-datepicker": "^6.1.0",
@@ -111,7 +111,7 @@
     "remark-gfm": "^4.0.0",
     "ts-key-enum": "^2.0.12",
     "url-parse": "^1.5.9",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "xstate": "^4.38.3"
   },
   "devDependencies": {
@@ -168,7 +168,7 @@
     "vite": "^7.1.11",
     "vite-plugin-svgr": "^4.3.0",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^3.2.4",
+    "vitest": "^4.1.0",
     "yup": "^1.7.0"
   },
   "resolutions": {
